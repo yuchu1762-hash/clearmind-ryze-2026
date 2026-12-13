@@ -14,13 +14,17 @@ ClearMind helps students choose one next step and see what would bring the other
 | [A tight deadline](https://yuchu1762-hash.github.io/clearmind-ryze-2026/?demo=deadline) | Choose **Organize**. Compare the reason with the study example. | A commitment tonight can move a review ahead of tomorrow’s exam. |
 | [AI handoff](https://yuchu1762-hash.github.io/clearmind-ryze-2026/?demo=handoff) | Choose **Add a report**, then **Check evidence**. Open both reports. | Both rely on an older screenshot. You can copy a request for current evidence. |
 
-For a closer comparison, return to **Exam week**, restart the example and let both reviews wait. Select **Add a thought**, enter `The first drawing is due tonight.` and choose **Organize**. Only the first order gets that deadline.
+For a closer comparison, return to **Exam week**, restart the example and let both reviews wait. Select **Add a thought**, enter `The first drawing was moved to tonight at 9 pm.` and choose **Organize**. Only the first drawing gets that deadline. Choose **Undo** to restore the original plan.
+
+If two reports point to the same file and page, ClearMind tells you where to look first. Where a requirement calls for a specific dimension, it can flag a missing measurement, a conflicting value or a unit conversion. A quoted requirement alone does not count as a measurement.
 
 **End study session** saves where you stopped. **Exam finished** releases the postponed reviews. Use the language control in the upper right to switch between English and Simplified Chinese. Each example keeps its own records until you choose **Restart example**.
 
 ## Scope and privacy
 
-The full Windows edition adds a local Qwen model for bilingual text analysis. This repository contains the compiled browser trial and this guide. The trial retains notes in this browser profile. Use fictional material on the public site and avoid confidential files. There is no app account, cloud sync or connection to other AI tools. GitHub Pages hosts the page and receives normal web requests.
+This repository contains the compiled browser trial and this guide. The trial keeps notes in this browser profile, with separate records for each example. It has no model endpoints, analytics, account sign-in or cloud sync. GitHub Pages receives ordinary web requests when you load the page. Please use fictional examples here and keep confidential work off the public site.
+
+The separate Windows edition adds a local Qwen model for bilingual text analysis. A personal workspace can also send a single excerpt to OpenAI or Google Antigravity on request. Two models can examine the same report separately and show which text they relied on. Agreement alone cannot approve a result. These optional connections are unavailable in the public trial.
 
 ClearMind reads the text you supply. It cannot open a cited drawing, verify a measurement, send instructions, or alert you while closed. Check original files yourself and keep independent reminders for important deadlines.
 
