@@ -29,7 +29,7 @@ The examples are fictional. Each has its own records and starts in English. Choo
 
 - **Today** shows the current task and next step. Use **Quick add** or **Alt + N** to capture an interruption. **Ctrl + Enter** submits. The optional preview can keep an entire passage as one unscheduled task.
 - **Review** keeps each order next to its reports. You can also paste a reply with a bracketed CM code in the ordinary box. Check the target before choosing **Save for review**. A code helps match a report to a task. Only a person checking the original can confirm the work.
-- **Library** searches task names, notes, source text and reports. Open an item to edit it or move a mistaken entry to **Trash**. Items in Trash can be restored. Unfinished edits and review comments are saved separately from confirmed decisions.
+- **Library** searches task names, notes, source text and reports. You can find the second drawing using `second CAD order`, `CAD order 2` or `第二单` in either language. Open an item to edit it or move a mistaken entry to **Trash**. Items in Trash can be restored. Unfinished edits and review comments are saved separately from confirmed decisions.
 - **简体中文** switches to Simplified Chinese. Use **English** to return. Changing the interface leaves your original text, evidence and timer intact.
 
 ## Scope and privacy
