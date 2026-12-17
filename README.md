@@ -8,28 +8,32 @@ An English exam tomorrow. Two CAD orders to check. Two projects waiting on AI to
 
 ## Try an interruption in one minute
 
-1. Open [Exam week](https://yuchu1762-hash.github.io/clearmind-ryze-2026/?demo=exam). On a fresh visit you’ll see **Study English first**. Your exam is tomorrow. The first step is one reading passage. Both CAD deadlines are still unknown.
-2. Open **See 5 saved items** to see the rest, then choose **Start studying**.
-3. Choose **Add progress or a new thought**. Paste the line below and look at the two changes before you choose **Save both**.
+1. Open [Exam week](https://yuchu1762-hash.github.io/clearmind-ryze-2026/?demo=exam). You’ll see **Study English first** on a fresh visit. Tomorrow’s exam comes before the two undated orders. **See 5 saved items** shows the rest.
+2. Choose **Start studying**. Next to the paper plane, select **Try this update**. A client gives you a deadline for order 2 while you’re on question 4.
+3. Read the two proposed changes. Edit the sentence if you like, then choose **Save both**. You’re still studying. Only order 2 gets the deadline.
+4. Choose **Review order 2**, reload the page, then select **Return to this**. You’re back at question 4. Choose **Try your own note** to leave the example.
 
-   > I got to question 4 in the reading exercise. CAD order 2 is due at 9 pm tonight.
+The examples use fictional records. Progress stays separate from your own work. **Restart example** resets the current example. **Back to my space** restores your own language, draft and work. On a small screen the link says **My space**.
 
-4. You’re still studying. Only the second order has a deadline. Choose **Review order 2**, reload the page, then choose **Return to this**. Your note still says question 4. You decide when you’ve finished it.
+## Try a different order
 
-Each example has separate fictional records. Returning to an example keeps your progress. **Restart example** starts that example over. **Back to my space** brings back your own language, draft and work. On a small screen the return link says **My space**.
+Open [Two deadlines](https://yuchu1762-hash.github.io/clearmind-ryze-2026/?demo=time). Select **Check my time**, or tap the clock on a small screen.
 
-## Can you take a break?
+| What you try | What to look for |
+| --- | --- |
+| **None** under **Break before starting** | The report takes 12 minutes and the poster takes 33. In a fresh example, you have about five minutes to spare. |
+| **15** | Even if the report finishes on time, the poster will be about ten minutes late. |
+| Select **None**, then **Try a different order** | Doing the whole poster first would put the report about 15 minutes behind. Compare the two finish times. |
+| Start the suggested session | Spend up to about 18 minutes on the poster before switching back to the report. The paper boat marks your time. You choose when to switch. |
 
-Open [Room for a break?](https://yuchu1762-hash.github.io/clearmind-ryze-2026/?demo=time) and choose **Check my time**. On a phone, tap the clock beside the estimate. The report takes 12 minutes and the poster takes 33. Their deadlines are about 30 and 50 minutes away.
+The clock runs in real time. Choose **Restart example** to start with fresh deadlines. You can also type `What if I do the poster first?` in this example.
 
-Choose **15** under **Break before starting**. You could still finish the report on time, but the poster would be about ten minutes late. Try a shorter break. Change an estimate with the pencil, then undo it. If the example has been sitting open, restart it to get fresh deadlines.
-
-The calculation covers precise deadlines in the next 24 hours. It counts shared prerequisites once and assumes uninterrupted work in deadline order. Missing estimates, unresolved handoffs and conflicting appointments are flagged. Your estimates mean **work still left**. A running clock never marks work complete.
+ClearMind checks deadlines with exact times over the next 24 hours, counts each prerequisite once and uses your estimates for **work still left**. It allows for classes with a known start and end, counting overlaps only once. Unclear times, missing estimates and outside dependencies limit what it can conclude. A timed session never marks work complete.
 
 ## Two more decisions
 
 - **[A tight deadline](https://yuchu1762-hash.github.io/clearmind-ryze-2026/?demo=deadline)**. One drawing needs attention tonight. See why the recommendation changes even though the exam is still tomorrow.
-- **[AI handoff](https://yuchu1762-hash.github.io/clearmind-ryze-2026/?demo=handoff)**. Choose **Add a report**, then **Check evidence**. Two reports agree on version 3, but both cite the same version 2 screenshot. Follow the link to the exact “v2” in a report. You decide what evidence to request next. It cannot inspect the underlying drawing.
+- **[AI handoff](https://yuchu1762-hash.github.io/clearmind-ryze-2026/?demo=handoff)**. Choose **Add a report**, then **Check evidence**. Two reports agree on version 3, but both cite the same version 2 screenshot. Follow the link to the exact “v2” in a report. You decide what evidence to request next. If two reports give different measurements for the same dimension on the same page, follow each reading to the quote. Copy a recheck request without including either report. You still need to check the original drawing.
 
 ## Use your own words
 
@@ -39,6 +43,9 @@ Type a few sentences on the [home page](https://yuchu1762-hash.github.io/clearmi
 
 | When | What to type |
 | --- | --- |
+| You remember two changes at once | With both items saved, enter `I submitted my book report. The poster now takes 20 minutes.` Check the names, time and deadline margin before saving. One undo restores both. |
+| You want to check a commitment | Ask `What’s due today?`, `When is the poster due?` or `What am I waiting on?` to look through your notes. |
+| You want to remember what you did | Ask `What did I finish today?` to see items you marked done. |
 | You’re unsure how to start | `What can you do for me?` |
 | You have a short gap | `I have 15 minutes. English exam tomorrow. A new idea for a travel app.` |
 | You know when you have to leave | `I’m free until 4:30 pm.` |
@@ -62,4 +69,4 @@ The Windows edition has a separate workspace with on-device Qwen and optional, e
 
 Built for Student Wellbeing and Productivity at [Ryze Hacks 2026](https://ryzehacks.devpost.com/). ChatGPT and OpenAI Codex assisted with planning, development, testing and writing. The lake and folded paper boat are drawn with local SVG. ClearMind uses React, Lucide, Manrope and Inter. The compiled HTML includes third-party notices in the `third-party-notices` template.
 
-ClearMind 0.8.0 · This repository contains the compiled browser edition and this guide.
+ClearMind 0.9.0 · This repository contains the compiled browser edition and this guide.
